@@ -6,4 +6,4 @@ The goal of this module is to make possible early cache for web app, before a we
 * Add possibility to use tags and delete cache by tags
 * Function to clear cache regularly
 * Integration with Laravel framework (Implement service provider and facade)  
-*   
+* Custom panel to manage, view info about cache  
